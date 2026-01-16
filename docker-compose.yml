@@ -1,0 +1,36 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: favorites_spotify_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: favorites_spotify
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  backend:
+    image: favorites_spotify
+    build: .
+    container_name: favorites_spotify
+    depends_on:
+      - postgres
+    ports:
+      - "8080:8080"
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/favorites_spotify
+      DB_USERNAME: postgres
+      DB_PASSWORD: postgres
+      JWT_SECRET: 9a8b7c6d5e4f3g2h1i0j9k8l7m6n5o4p3q2r1s0t
+      JWT_EXPIRATION: 86400000
+      CLIENT_ID: 24a841e4e3b54978b1f137b5c387cb53
+      CLIENT_SECRET: a7ed2eb0f6ba4c1298013a2496bc8653
+    restart: unless-stopped
+
+volumes:
+  pgdata:

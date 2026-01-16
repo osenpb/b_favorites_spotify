@@ -1,0 +1,47 @@
+spring:
+  application:
+    name: "favorites_spotify_backend"
+
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    #defer-datasource-initialization: true
+
+  output:
+    ansi:
+      enabled: ALWAYS
+#
+#  sql:
+#    init:
+#      mode: alway
+#      encoding: UTF-8
+
+spotify:
+  api:
+    base-url: ${SPOTIFY_URL}
+  client-id: ${CLIENT_ID}
+  client-secret: ${CLIENT_SECRET}
+
+
+application:
+  security:
+    jwt:
+      secret-key: ${JWT_SECRET}
+      expiration: 30
+      refresh-expiration: 300
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    path: /swagger-ui.html
+
+#logging.level.org.springframework.web.reactive.function.client.ExchangeFunctions=DEBUG
+
