@@ -63,14 +63,6 @@ Incluye:
 - @ControllerAdvice para manejo global
 - Respuestas de error claras y consistentes
 
-
-### 📄 Paginación
-
-- La API implementa paginación usando Pageable de Spring:
-- Soporte para page, size y sort
-- Respuestas optimizadas para listados grandes
-- Compatible con frontend moderno (Angular, React, etc.)
-
 ## 🧪 Enfoque del proyecto
 
 OsenShop está diseñado como:
@@ -87,7 +79,6 @@ Especial énfasis en:
 
 ## 📌 Próximas mejoras
 
-- Tests unitarios y de integración.
 - Documentación con OpenAPI / Swagger.
 - Sección de música por categorías.
 - Front: mostrar errores o advertencias al usuario.
