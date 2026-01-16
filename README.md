@@ -1,9 +1,10 @@
-# OsenShop 🛒
+# Favoritos de Spotify 🛒
 
-OsenShop es una aplicación e‑commerce backend desarrollada con Java 21 y Spring Boot, enfocada en buenas prácticas de arquitectura, seguridad y diseño orientado a portafolio profesional.
+Favoritos de Spotify nació como un reto práctico de consumo de APIs externas. 
+Para este caso escogí Spotify, al proveer documentación clara que me permitió gestionar adecuadamente el uso de
+la información.
 
-El proyecto implementa autenticación basada en JWT, manejo de DTOs, excepciones personalizadas, filtros de Spring Security y paginación, combinando Clean Architecture para el módulo de autenticación y una arquitectura feature‑based para el resto del dominio.
-Además cumple con principios SOLID.
+Con esta aplicación, el usuario puede almacenar en base de datos local sus canciones favoritas y tener un registro no dependiente de internet.
 
 ## 🚀 Tecnologías principales
 
@@ -13,6 +14,7 @@ Además cumple con principios SOLID.
 - Spring Data JPA
 - Hibernate
 - REST API
+- WebClient
 - Maven
 - Base de datos: PostgreSQL
 - Docker
@@ -37,10 +39,10 @@ El módulo de autenticación sigue principios de Clean Architecture, separando c
 #### Enfoque híbrido
 
 - Auth → Clean Architecture.
-- Resto del dominio → Arquitectura feature‑based
+- Resto del dominio → Arquitectura feature‑based.
 
- Esto permite:
-- Máxima claridad en un módulo crítico como autenticación
+Esto permite:
+- Máxima claridad en un módulo crítico como autenticación.
 - Escalabilidad y organización por contexto funcional en el resto del sistema
 
 El proyecto utiliza DTOs para:
@@ -53,7 +55,7 @@ El proyecto utiliza DTOs para:
 Incluye:
 
 - DTOs de request y response
-- Conversión explícita entre entidades y DTOs
+- Conversión explícita entre entidades y DTOs.
 
 ### ⚠️ Manejo de Excepciones
 
@@ -85,5 +87,7 @@ Especial énfasis en:
 
 ## 📌 Próximas mejoras
 
-- Tests unitarios y de integración
-- Documentación con OpenAPI / Swagger
+- Tests unitarios y de integración.
+- Documentación con OpenAPI / Swagger.
+- Sección de música por categorías.
+- Front: mostrar errores o advertencias al usuario.

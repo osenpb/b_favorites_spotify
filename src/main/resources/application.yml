@@ -1,6 +1,6 @@
 spring:
   application:
-    name: "favorites_spotify_backend"
+    name: "favorites_spotify"
 
   datasource:
     url: ${DB_URL}
@@ -12,16 +12,16 @@ spring:
     hibernate:
       ddl-auto: update
     show-sql: true
-    #defer-datasource-initialization: true
+    defer-datasource-initialization: true
 
   output:
     ansi:
       enabled: ALWAYS
-#
-#  sql:
-#    init:
-#      mode: alway
-#      encoding: UTF-8
+
+  sql:
+    init:
+      mode: always
+      encoding: UTF-8
 
 spotify:
   api:
