@@ -6,7 +6,7 @@ la información.
 
 Con esta aplicación, el usuario puede almacenar en base de datos local sus canciones favoritas y tener un registro no dependiente de internet.
 
-## 🚀 Tecnologías principales
+## Tecnologías principales
 
 - Java 21
 - Spring Boot
@@ -19,7 +19,7 @@ Con esta aplicación, el usuario puede almacenar en base de datos local sus canc
 - Base de datos: PostgreSQL
 - Docker
 
-## 🔐 Seguridad y Autenticación
+## Seguridad y Autenticación
 
 El módulo de autenticación sigue principios de Clean Architecture, separando claramente:
 
@@ -35,7 +35,7 @@ El módulo de autenticación sigue principios de Clean Architecture, separando c
 - Separación de responsabilidades entre capas
 - Manejo centralizado de errores de seguridad
 
-## 🧩 Arquitectura del proyecto
+## Arquitectura del proyecto
 #### Enfoque híbrido
 
 - Auth → Clean Architecture.
@@ -57,13 +57,13 @@ Incluye:
 - DTOs de request y response
 - Conversión explícita entre entidades y DTOs.
 
-### ⚠️ Manejo de Excepciones
+### Manejo de Excepciones
 
 - Excepciones personalizadas por dominio
 - @ControllerAdvice para manejo global
 - Respuestas de error claras y consistentes
 
-## 🧪 Enfoque del proyecto
+## Enfoque del proyecto
 
 OsenShop está diseñado como:
 
@@ -77,7 +77,7 @@ Especial énfasis en:
 - Modularidad
 - Legibilidad del código
 
-## 📌 Próximas mejoras
+## Próximas mejoras
 
 - Documentación con OpenAPI / Swagger.
 - Sección de música por categorías.
